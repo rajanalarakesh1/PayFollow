@@ -1,0 +1,19 @@
+PAYFOLLOW | INFER-A-THON
+Track: Agentic Businesses in India
+
+Full Name of Team Leader: [Your registered full name]
+Phone Number of Team Leader: [Your number with country code]
+Team Name: [Your registered team name, or PayFollow if free to choose]
+Team Member Names: [Full names, comma-separated]
+Team Member Emails: [Emails in the same order, comma-separated]
+GitHub Repo for Project: [Public PayFollow GitHub repository URL]
+Demo Link: [Optional public URL. The Codex preview is private.]
+PPT: PayFollow.pptx [Upload the file if supported.]
+
+PROJECT DESCRIPTION
+PayFollow helps Indian distributors reconcile incoming payments and decide when to follow up on invoices. It accepts English and Hindi messages, text-based invoice PDFs, and UPI CSV exports. It checks the ledger, explains its confidence, asks for missing references, and holds reminders when a customer has an open promise or dispute. The workflow exports structured JSON. Outgoing drafts require a live SIE guard pass and human approval before entering the simulated outbox.
+
+60-SECOND DEMO
+Start with the invoice PDF. Show the extracted amount and due date and the reminder draft. Next, open the UPI CSV. Show how “bill #1041” and the misspelled payer match the same ledger record. On a live passing SIE verdict, approve it and show the zero-balance mock update. Then show the two possible Patel matches and read the Hindi clarification. Open the Hindi payment promise and the English dispute to show two holds. Export the JSON and point to the original evidence, the decision and the guard verdict.
+
+Be explicit that this is synthetic data and a simulated ledger/outbox. If SIE is unavailable, show the blocked approval and describe the live path as unverified.

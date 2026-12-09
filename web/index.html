@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PayFollow</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="frame bar"><strong>PayFollow</strong><span>Receivables workspace</span></div></header>
+<main class="frame">
+<div class="intro"><div><h1>Invoice follow-ups</h1><p>Review a message, invoice PDF, or UPI export against the sample ledger.</p></div><p>Demo ledger · 8 Dec 2026</p></div>
+<div class="workspace">
+<section class="panel queue"><h2>Demo cases</h2>
+<ul id="samples">
+<li><button data-case="payment">Match a UPI payment<small>CSV · English</small></button></li>
+<li><button data-case="clarify">Ask which invoice<small>Text · Hindi</small></button></li>
+<li><button data-case="promise">Wait on a promise<small>Text · Hindi</small></button></li>
+<li><button data-case="invoice">Draft a payment reminder<small>PDF · English</small></button></li>
+<li><button data-case="dispute">Hold a disputed invoice<small>Text · English</small></button></li>
+</ul>
+<form id="upload-form" class="stack"><label>Analyze a sample-format file<input id="upload" type="file" accept=".txt,.csv,.pdf" required></label><button class="primary">Analyze file</button></form>
+<p id="form-status" role="status"></p>
+</section>
+<section id="detail" class="panel" aria-label="Decision"><h2>Select a demo case</h2><p>See the extracted fields, match confidence, proposed action and guard result.</p></section>
+</div>
+<footer><a href="payfollow-source.zip" download>Source ZIP</a><a href="PayFollow.pptx" download>Pitch deck</a><a href="submission.txt" download>Submission sheet</a></footer>
+</main></body></html>
